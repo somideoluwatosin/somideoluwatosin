@@ -10,15 +10,16 @@ Data, analytics and cloud engineer based in Essex, UK. I build data pipelines, a
 
 ## 🛠️ What I work with
 
-**Data:** SQL · Snowflake · Python (pandas) · ETL/ELT · data modelling  
+**Data:** SQL · Snowflake · dbt Core · DuckDB · Python (pandas) · ETL/ELT · data modelling · data testing  
 **Cloud:** AWS (Lambda, API Gateway, S3, CloudFront, IAM) · Azure (Data Factory, Blob Storage)  
 **BI:** Power BI (DAX) · Tableau  
+**DevOps:** Git · GitHub Actions (CI)  
 **AI:** LLM agents and tool calling · Claude Code  
-**Learning now:** dbt Core · GitHub Actions · Spark
+**Learning now:** Spark · Terraform
 
 ## 🚀 What I'm building
 
-- **parcel-analytics** - a dbt project modelling parcel SLA performance (in progress)
+- **[parcel-analytics](https://github.com/somideoluwatosin/parcel-analytics)** - a dbt Core project modelling parcel SLA performance by carrier and hub: staging, intermediate and mart layers, an incremental model, 52 data tests and CI on GitHub Actions
 - **Jarvis** - a Python AI agent assistant that plans and calls tools and APIs
 - **AWS Secure Media Delivery** - a serverless app on Lambda, API Gateway, S3 and CloudFront
 - **ANPR system** - Python computer vision with YOLOv8 that detects and reads vehicle number plates
