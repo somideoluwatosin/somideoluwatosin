@@ -6,7 +6,7 @@ Data, analytics and cloud engineer based in Essex, UK. I build data pipelines, a
 
 **Certifications:** AWS Certified Solutions Architect - Associate · AWS Certified Cloud Practitioner · Lean Six Sigma Black Belt
 
-**Studying:** BSc (Hons) Computer Science, University of Derby
+**Education:** BSc (Hons) Computer Science (First Class), University of Derby
 
 ## 🛠️ What I work with
 
