@@ -23,7 +23,7 @@ Data, analytics and cloud engineer based in Essex, UK. I build data pipelines, a
 - **[parcel-analytics](https://github.com/somideoluwatosin/parcel-analytics)** - a dbt Core project modelling parcel SLA performance by carrier and hub: staging, intermediate and mart layers, an incremental model, 52 data tests and CI on GitHub Actions
 - **[Jarvis](https://github.com/somideoluwatosin/jarvis)** - a personal AI assistant in Python: an LLM agent that plans, calls tools (weather, maths, notes) and answers by text or voice, built from scratch on the tool-calling loop
 - **[AWS Secure Media Delivery](https://github.com/somideoluwatosin/aws-media-delivery)** - a serverless media platform: private S3, CloudFront signed URLs, Lambda, API Gateway and Cognito, all in Terraform with a budget alarm, plus a Next.js / TypeScript dashboard
-- **ANPR system** - Python computer vision with YOLOv8 that detects and reads vehicle number plates
+- **[ANPR system](https://github.com/somideoluwatosin/anpr-system)** - Python computer vision with YOLOv8 that detects and reads vehicle number plates
 - **[Systematic trading research](https://github.com/somideoluwatosin/systematic-trading-research)** - a Python backtesting engine testing trading strategies on unseen data with real broker costs (active, 2027)
 
 More public repos are on the way.
