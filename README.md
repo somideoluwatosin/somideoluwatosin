@@ -22,9 +22,9 @@ Data, analytics and cloud engineer based in Essex, UK. I build data pipelines, a
 - **Jarvis** - a Python AI agent assistant that plans and calls tools and APIs
 - **AWS Secure Media Delivery** - a serverless app on Lambda, API Gateway, S3 and CloudFront
 - **ANPR system** - Python computer vision with YOLOv8 that detects and reads vehicle number plates
-- **Trading bot** - a Python algorithmic trading bot (in progress)
+- **[Systematic trading research](https://github.com/somideoluwatosin/systematic-trading-research)** - a Python backtesting engine testing trading strategies on unseen data with real broker costs (active, 2027)
 
-Public repos for these are on the way.
+More public repos are on the way.
 
 ## 📫 Contact
 
