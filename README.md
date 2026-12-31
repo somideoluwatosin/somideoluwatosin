@@ -21,6 +21,8 @@ Data, analytics and cloud engineer based in Essex, UK. I build data pipelines, a
 - **parcel-analytics** - a dbt project modelling parcel SLA performance (in progress)
 - **Jarvis** - a Python AI agent assistant that plans and calls tools and APIs
 - **AWS Secure Media Delivery** - a serverless app on Lambda, API Gateway, S3 and CloudFront
+- **ANPR system** - Python computer vision with YOLOv8 that detects and reads vehicle number plates
+- **Trading bot** - a Python algorithmic trading bot (in progress)
 
 Public repos for these are on the way.
 
