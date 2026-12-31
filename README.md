@@ -1,6 +1,6 @@
 # Hi, I'm Olu 👋
 
-Data, analytics and cloud engineer based in Essex, UK. I build data pipelines, automations and AI tools that turn messy operational data into decisions.
+Data, analytics and cloud engineer based in Essex, UK. I build data pipelines, automations and AI tools that turn messy data into decisions.
 
 **Currently:** BI Analyst at Pro Carrier (logistics) - Python and SQL pipelines on Snowflake, Power BI and Tableau reporting, and daily automations for operations teams and clients across Europe.
 
@@ -30,4 +30,4 @@ More public repos are on the way.
 
 ## 📫 Contact
 
-[LinkedIn](https://uk.linkedin.com/in/oluwatosin-somide-193a25312)
+[Portfolio](https://somideoluwatosin.github.io) · [LinkedIn](https://www.linkedin.com/in/oluwatosin-somide)
